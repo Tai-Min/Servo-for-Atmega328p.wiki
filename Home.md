@@ -25,52 +25,52 @@ activate servo and queue it in interrupt routine <br><br>
 deactivate servo and free slot in interrupt routine
 
 ## void setMinAngle(int angle)
-set minimal angle your servo is capable of <br><br>
+set minimum angle servo is capable of <br><br>
 **parameters**
-* **int angle:** minimal angle for your servo in degrees
+* **int angle:** minimum angle for servo in degrees
 
 ## void setMaxAngle(int angle)
-set maximal angle your servo is capable of <br><br>
+set maximum angle servo is capable of <br><br>
 **parameters**
-* **int angle:** maximal angle for your servo in degrees
+* **int angle:** maximum angle for servo in degrees
 
 ## void setMinPulse(int pulse)
-set pulse for minimal angle your servo is capable of <br><br>
+set pulse for minimum angle servo is capable of <br><br>
 **parameters**
-* **int pulse:** pulse for minimal angle for your servo in microseconds
+* **int pulse:** pulse for minimum angle for servo in microseconds
 
 ## void setMaxPulse(int pulse)
-set pulse for maximal angle your servo is capable of <br><br>
+set pulse for maximum angle servo is capable of <br><br>
 **parameters**
-* **int pulse:** pulse for maximal angle for your servo in microseconds
+* **int pulse:** pulse for maximum angle for servo in microseconds
 
 ## void setUsableMinAngle(int angle)
-set minimal degree you **want** your servo to move to  <br><br>
+set minimum degree you **want** servo to move to  <br><br>
 **parameters**
-* **int angle:** minimal angle for your servo in degrees
+* **int angle:** minimum angle for servo in degrees
 
 ## void setUsableMaxAngle(int angle)
-set maximal degree you **want** your servo to move to  <br><br>
+set maximum degree you **want** servo to move to  <br><br>
 **parameters**
-* **int angle:** maximal angle for your servo in degrees
+* **int angle:** maximum angle for servo in degrees
 
 ## void setUsableMinPulse(int pulse)
-set pulse for minimal degree you **want** your servo to move to <br><br>
+set pulse for minimum degree you **want** servo to move to <br><br>
 **parameters**
-* **int pulse:** pulse for minimal angle for your servo in microseconds
+* **int pulse:** pulse for minimum angle for servo in microseconds
 
 ## void setUsableMaxPulse(int pulse)
-set pulse for maximal degree you **want** your servo to move to <br><br>
+set pulse for maximum degree you **want** servo to move to <br><br>
 **parameters**
-* **int pulse:** pulse for maximal angle for your servo in microseconds
+* **int pulse:** pulse for maximum angle for servo in microseconds
 
 ## void setAngle(int angle)
-move your servo to specified angle<br><br>
+move servo to specified angle<br><br>
 **parameters**
 * **int angle:** angle to move to, when out of usable min/max boundaries angle will be set to closest usable value
 
 ## void setPulse(int pulse)
-move your servo to angle that matches given pulse<br><br>
+move servo to angle that matches given pulse<br><br>
 **parameters**
 * **int pulse:** pulse for angle to move to, when out of usable min/max boundaries pulse will be set to closest usable value
 
@@ -87,14 +87,41 @@ move your servo to angle that matches given pulse<br><br>
 * pin of selected servo
 
 ## int getMinAngle()
+**return value**
+* minimum angle servo is capable of
 
+## int getMaxAngle()
+**return value**
+* maximum angle servo is capable of
 
-int getMaxAngle();
-int getMinPulse();
-int getMaxPulse();
-int getUsableMinAngle();
-int getUsableMaxAngle();
-int getUsableMinPulse();
-int getUsableMaxPulse();
-int getAngle();
-int getPulse();  
+## int getMinPulse()
+**return value**
+* pulse for minimum angle servo is capable of
+
+## int getMaxPulse()
+**return value**
+* pulse for maximum angle servo is capable of
+
+## int getUsableMinAngle()
+**return value**
+* usable minimum angle of servo
+
+## int getUsableMaxAngle()
+**return value**
+* usable maximum angle of servo
+
+## int getUsableMinPulse()
+**return value**
+* pulse for usable minimum angle of servo
+
+## int getUsableMaxPulse()
+**return value**
+* pulse for usable maximum angle of servo
+
+## int getAngle()
+**return value**
+* current angle of servo
+
+## int getPulse()
+**return value**
+* pulse of current angle of servo
