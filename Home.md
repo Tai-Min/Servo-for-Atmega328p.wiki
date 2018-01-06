@@ -68,7 +68,7 @@ activate servo and queue it in interrupt routine <br><br>
 
 **return value**
 * **true:** if servo has been activated
-* **false:** if pin is out of 2 - 13 scope **OR** 6 servo limit has been reached **OR** another servo uses same pin
+* **false:** if pin is not between 2 - 13 **OR** 6 servo limit has been reached **OR** another servo uses given pin
 ***
 
 ### void deactivate()
