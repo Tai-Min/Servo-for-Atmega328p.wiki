@@ -1,4 +1,4 @@
-## protected
+# protected
 ### methods
 * [int pulseToAngle(int)]()
 * [int angleToPulse(int)]()
