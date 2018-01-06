@@ -1,8 +1,10 @@
 ### protected
 #### methods
+* [int pulseToAngle(int)]()
+* [int angleToPulse(int)]()
 ### public
 #### enumerators
-* PIN
+* [atmega328p](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#enum-atmega328p-)
 #### methods
 * [Servo()](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#servo)<br>
 * [~Servo()](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#servo-1)<br>
