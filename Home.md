@@ -63,7 +63,7 @@ prepare class for next Timer1 cycle <br>
 ### bool activate(int pin)
 activate servo and queue it in interrupt routine <br><br>
 **parameters**
-* **int pin:** pin with attached servo (2 - 13 for Arduino with 328p processor or when working with 328p pinout use enum PIN for convenience)
+* **int pin:** pin with attached servo (0 - 13 for Arduino Uno pinout or when working with Atmega328p pinout use enum [atmega328p](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#enum-atmega328p-) for convenience)
 ***
 
 **return value**
