@@ -22,3 +22,15 @@
 * [setPulse](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-setpulseint-pulse)<br>
 * [getServoNumber](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#static-int-getservonumber)<br>
 * [getServoIndex](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getservoindex)<br>
+
+* [getPin](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getpin)<br>
+* [getMinAngle](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getminangle)<br>
+* [getMaxAngle](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getmaxangle)<br>
+* [getMinPulse](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getminpulse)<br>
+* [getMaxPulse](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getmaxpulse)<br>
+* [getUsableMinAngle](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getusableminangle)<br>
+* [getUsableMaxAngle](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getusablemaxangle)<br>
+* [getUsableMinPulse](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getusableminpulse)<br>
+* [getUsableMaxPulse](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getusablemaxpulse)<br>
+* [getAngle](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getangle)<br>
+* [getPulse](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#int-getpulse)<br>
