@@ -124,4 +124,4 @@ move servo to angle that matches given pulse<br><br>
 
 ## int getPulse()
 **return value**
-* pulse of current angle of servo
+* pulse for current angle of servo
