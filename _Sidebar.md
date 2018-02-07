@@ -12,6 +12,7 @@
 * [static void ISRreset()](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#static-void-isrreset)<br>
 * [bool activate(int)](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#bool-activateint-pin)<br>
 * [void deactivate()](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-deactivate)<br>
+* [bool isActive()](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#bool-isactive)<br>
 * [void setMinAngle(int)](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-setminangleint-angle)<br>
 * [void setMaxAngle(int)](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-setmaxangleint-angle)<br>
 * [void setMinPulse(int)](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-setminpulseint-pulse)<br>
