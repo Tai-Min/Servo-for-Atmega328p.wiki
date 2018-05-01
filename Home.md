@@ -23,10 +23,11 @@ Sends pulse for next queued servo in interrupt routine. <br>
 **Do not call this function outside of ISR(TIMER1_COMPB_vect) interrupt routine.**
 ***
 
-### bool activate(int pin, int angle)
+### bool activate(int8_t pin, int16_t angle)
 Activate servo, set it to given angle and queue it in interrupt routine <br><br>
 **parameters**
-* **int pin:** pin with attached servo (0 - 13 for Arduino Uno pinout)
+* **int8_t pin:** pin with attached servo (0 - 13 for Arduino Uno pinout)
+* **int16_t angle:** angle to set servo to after activation
 
 **return value**
 * **true:** if servo has been activated
@@ -44,46 +45,46 @@ Returns whether servo is active. <br><br>
 * **false:** if servo is not active
 ***
 
-### void setMinAngle(int angle)
+### void setMinAngle(int16_t angle)
 Set minimum angle servo is capable of. <br><br>
 **parameters**
-* **int angle:** minimum angle for servo in degrees
+* **int16_t angle:** minimum angle for servo in degrees
 ***
 
-### void setMaxAngle(int angle)
+### void setMaxAngle(int16_t angle)
 Set maximum angle servo is capable of. <br><br>
 **parameters**
-* **int angle:** maximum angle for servo in degrees
+* **int16_t angle:** maximum angle for servo in degrees
 ***
 
-### void setMinPulse(int pulse)
+### void setMinPulse(uint16_t pulse)
 Set pulse for minimum angle servo is capable of. <br><br>
 **parameters**
-* **int pulse:** pulse for minimum angle for servo in microseconds
+* **uint16_t pulse:** pulse for minimum angle for servo in microseconds
 ***
 
-### void setMaxPulse(int pulse)
+### void setMaxPulse(uint16_t pulse)
 Set pulse for maximum angle servo is capable of. <br><br>
 **parameters**
-* **int pulse:** pulse for maximum angle for servo in microseconds
+* **uint16_t pulse:** pulse for maximum angle for servo in microseconds
 ***
 
-### void setUsableMinAngle(int angle)
+### void setUsableMinAngle(int16_t angle)
 Set minimum degree you **want** your servo to move to.  <br><br>
 **parameters**
-* **int angle:** minimum angle for servo in degrees
+* **int16_t angle:** minimum angle for servo in degrees
 ***
 
-### void setUsableMaxAngle(int angle)
+### void setUsableMaxAngle(int16_t angle)
 Set maximum degree you **want** your servo to move to.  <br><br>
 **parameters**
-* **int angle:** maximum angle for servo in degrees
+* **int16_t angle:** maximum angle for servo in degrees
 ***
 
-### void setAngle(int angle)
+### void setAngle(int16_t angle)
 Move servo to specified angle.<br><br>
 **parameters**
-* **int angle:** angle to move to, when out of usable min/max boundaries angle will be set to closest usable value
+* **int16_t angle:** angle to move to, when out of usable min/max/usableMin/usableMax boundaries, nothing will happen
 ***
 
 ### static uint8_t getServoNumber()
@@ -94,7 +95,7 @@ Move servo to specified angle.<br><br>
 ### int8_t getPin()
 **return value**
 * pin of selected servo
-* **-1** if servo is not active
+* **-1:** if servo is not active
 ***
 
 ### int16_t getMinAngle()
