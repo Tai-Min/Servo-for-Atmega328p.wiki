@@ -7,8 +7,8 @@
 * [bool activate(int8_t, int16_t )](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#bool-activateint8_t-pin-int16_t-angle)<br>
 * [void deactivate()](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-deactivate)<br>
 * [bool isActive()](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#bool-isactive)<br>
-* [void setMinAngle(int16_t )](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-setminangleint16_t-angle)<br>
-* [void setMaxAngle(int16_t )](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-setmaxangleint16_t-angle)<br>
+* [void setMinAngle(int16_t)](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-setminangleint16_t-angle)<br>
+* [void setMaxAngle(int16_t)](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-setmaxangleint16_t-angle)<br>
 * [void setMinPulse(uint16_t)](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-setminpulseuint16_t-pulse)<br>
 * [void setMaxPulse(uint16_t)](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-setmaxpulseuint16_t-pulse)<br>
 * [void setUsableMinAngle(int16_t )](https://github.com/Tai-Min/Servo-for-Atmega328p/wiki#void-setusableminangleint16_t-angle)<br>
